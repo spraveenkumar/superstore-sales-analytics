@@ -69,6 +69,9 @@ Databricks Dashboard
 
 ---
 
+### Upload CSV files to:
+/Volumes/<catalog>/<schema>/superstore_raw_vol/
+
 ## 📂 Project Structure
 
 ```
